@@ -1,4 +1,5 @@
 #version 330 compatibility
+#include "/lib/settings.glsl"
 
 uniform sampler2D lightmap;
 uniform sampler2D gtexture;
@@ -9,8 +10,6 @@ in vec2 lmcoord;
 in vec2 texcoord;
 in vec4 glcolor;
 in vec3 normal;
-
-#define enableNormalView
 
 /* RENDERTARGETS: 0 */
 layout(location = 0) out vec4 color;
