@@ -6,7 +6,7 @@ The documentation used for starting out can be found at [Iris Docs](https://shad
 
 The Project structure is based on the [Base-330](https://github.com/shaderLABS/Base-330) template pack
 
-The GLSL source code is located in the [shaders](./.minecraft/shaderpacks/Base-330-main/shaders) directory.
+The GLSL source code is located in the [shaders](.minecraft/shaderpacks/Countereds-CG-Shader/shaders) directory.
 
 Currently implemented features:
 
