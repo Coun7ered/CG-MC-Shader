@@ -3,7 +3,7 @@
 uniform sampler2D lightmap;
 uniform sampler2D gtexture;
 
-const float transparency = 0.9;
+#define transparency 0.5 // [0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0]
 
 const int dither[64] = int[](
 0, 32,  8, 40,  2, 34, 10, 42,

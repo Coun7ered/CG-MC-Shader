@@ -21,6 +21,7 @@ Code is located in [gbuffers_water.fsh](.minecraft/shaderpacks/Countereds-CG-Sha
 
 1. We use a screen space approach to discard pixels based on a dithering map.
 2. In the shaders.properties we disable alpha blending, so that the blocks don't use their built-in alpha blending anymore
+3. Transparency is marked as a configurable variable, allowing for changes in [real time](.minecraft/shaderpacks/Countereds-CG-Shader/shaders/realtime.properties) 
 
 ## Config
 
