@@ -3,7 +3,8 @@
 uniform sampler2D lightmap;
 uniform sampler2D gtexture;
 
-#define transparency 0.5 // [0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0]
+#define transparency 0.7 // [0.0 0.1 0.2 0.3 0.4 0.5 0.6 0.7 0.8 0.9 1.0]
+#define enableDithering
 
 const int dither[64] = int[](
 0, 32,  8, 40,  2, 34, 10, 42,
@@ -24,6 +25,7 @@ in vec4 glcolor;
 layout(location = 0) out vec4 color;
 
 void main() {
+	#ifdef enableDithering
 	int x = int(gl_FragCoord.x) % 8;
 	int y = int(gl_FragCoord.y) % 8;
 
@@ -34,6 +36,7 @@ void main() {
 	if (transparency <= normalized) {
 		discard;
 	}
+	#endif
 	color = texture(gtexture, texcoord) * glcolor;
 	color *= texture(lightmap, lmcoord);
 }
